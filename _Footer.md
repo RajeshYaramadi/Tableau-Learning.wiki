@@ -1,0 +1,1 @@
+A recursive SQL common table expression (CTE) is a query that continuously references a previous result until it returns an empty result. It's best used as a convenient way to extract information from hierarchical data. It's achieved using a CTE, which in SQL is known as a “with” statement.
