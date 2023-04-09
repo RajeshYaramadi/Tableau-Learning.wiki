@@ -12,9 +12,11 @@ select *
 from emp
 
 --Find the hierarchy of employees under a given manager
+
+
  with recursive Emp_Hierarchy as
  (
- select empno,ename,mgr,job
+ select empno , ename , mgr ,job
 	 from emp
 	 where ename='SCOTT'
 	 
@@ -29,6 +31,7 @@ from emp
  
 ----------------------------------------------------------------------
 --fIND THE HIEARARCHY OF MANAGERS FOR GIVEN EMPLOYEE
+
  with recursive Emp_Hierarchy as
  (
  select empno,ename,mgr,job
